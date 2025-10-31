@@ -1,0 +1,25 @@
+.todos-list {
+  width: 100%;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+}
+
+.delete-icon,
+.edit-icon {
+  margin-right: 10px;
+}
+
+.delete-icon:hover {
+  color: red;
+}
+
+.edit-icon:hover {
+  color: blue;
+}
+
+.completed {
+  text-decoration: line-through;
+}

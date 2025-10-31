@@ -1,0 +1,11 @@
+<app-todos-header text="Todos"></app-todos-header>
+
+<app-add-todo (todoAdded)="onAddTodo($event)"></app-add-todo>
+
+@if (isLoading()) {
+<app-page-loader></app-page-loader>
+} @else if (todosCount() > 0) {
+<app-todos></app-todos>
+} @else {
+<app-empty-page text="No todos found" />
+}

@@ -1,0 +1,10 @@
+<mat-form-field class="todo-input">
+  <mat-label>Add TODO</mat-label>
+  <input matInput [(ngModel)]="search" (keyup.enter)="onAddTodo()" />
+
+  @if (search) {
+  <mat-icon matSuffix class="add-icon" (click)="onAddTodo()">check</mat-icon>
+  } @if (search) {
+  <mat-icon matSuffix class="clear-icon" (click)="clearInput()">close</mat-icon>
+  }
+</mat-form-field>

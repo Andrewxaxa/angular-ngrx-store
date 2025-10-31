@@ -1,0 +1,10 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+app-add-todo {
+  width: 100%;
+  max-width: 700px;
+}

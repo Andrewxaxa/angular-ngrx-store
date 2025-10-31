@@ -1,0 +1,12 @@
+<h3 mat-dialog-title>Edit todo</h3>
+
+<mat-dialog-content>
+  <mat-form-field class="form-field">
+    <mat-label>Todo title</mat-label>
+    <input matInput [(ngModel)]="title" (keyup.enter)="onConfirm()" />
+  </mat-form-field>
+</mat-dialog-content>
+<mat-dialog-actions>
+  <button matButton (click)="onReject()">Cancel</button>
+  <button matButton (click)="onConfirm()" cdkFocusInitial>Confirm</button>
+</mat-dialog-actions>

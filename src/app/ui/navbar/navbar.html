@@ -1,0 +1,31 @@
+<nav class="header">
+  <a
+    class="header-item"
+    matButton="tonal"
+    routerLink=""
+    routerLinkActive="active"
+    data-testid="nav-home"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    <mat-icon
+      class="header-icon"
+      aria-hidden="false"
+      aria-label="Example home icon"
+      fontIcon="home"
+    ></mat-icon>
+    Home
+  </a>
+
+  @for(route of routes; track $index) {
+  <a
+    class="header-item"
+    matButton="tonal"
+    routerLinkActive="active"
+    [routerLink]="route.path"
+    [routerLinkActiveOptions]="{ exact: true }"
+    >{{ route.name }}</a
+  >
+  }
+
+  <span class="spacer"></span>
+</nav>

@@ -1,0 +1,24 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.todo-input {
+  width: 100%;
+}
+
+.add-icon,
+.clear-icon {
+  padding: 4px;
+  cursor: pointer;
+}
+
+.add-icon:hover {
+  color: green;
+  font-weight: bold;
+}
+
+.clear-icon:hover {
+  color: gray;
+  font-weight: bold;
+}

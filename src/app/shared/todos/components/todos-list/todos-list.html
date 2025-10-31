@@ -1,0 +1,11 @@
+<mat-selection-list class="todos-list">
+  @for (todo of todos(); track todo.id) {
+  <mat-list-option [selected]="todo.completed" (click)="onToggle(todo)">
+    <div class="todo-item">
+      <mat-icon class="edit-icon" (click)="onEditClicked(todo, $event)">edit</mat-icon>
+      <mat-icon class="delete-icon" (click)="onDeleteClicked(todo.id, $event)">delete</mat-icon>
+      <span [ngClass]="{ completed: todo.completed }">{{ todo.title }}</span>
+    </div>
+  </mat-list-option>
+  }
+</mat-selection-list>

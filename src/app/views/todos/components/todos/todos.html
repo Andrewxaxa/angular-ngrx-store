@@ -1,0 +1,7 @@
+<app-todos-filter (filterChanged)="onFilterChanged($event)"></app-todos-filter>
+
+<app-todos-list
+  [todos]="filteredTodos()"
+  (deleteClicked)="onDeleteClicked($event)"
+  (todoEdited)="onTodoEdited($event)"
+></app-todos-list>
